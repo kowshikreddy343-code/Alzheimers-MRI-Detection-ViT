@@ -1,0 +1,4 @@
+Metric,Original ViT,Balanced ViT,Improvement
+Accuracy,0.5781,0.5021,-0.07599999999999996
+Balanced Accuracy,0.4197,0.5355,0.11579999999999996
+Macro F1 Score,0.4065,0.4063,-0.00019999999999997797

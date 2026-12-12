@@ -1,0 +1,5 @@
+Category,Mean Intensity,Standard Deviation,Minimum Intensity,Maximum Intensity
+Mild_Demented,66.69,79.71,0,255
+Moderate_Demented,68.81,82.16,0,255
+Non_Demented,73.52,84.5,0,255
+Very_Mild_Demented,69.32,81.43,0,255

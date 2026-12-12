@@ -1,0 +1,9 @@
+DUPLICATE MRI IMAGE ANALYSIS
+----------------------------
+Total images checked: 6400
+Unique image files: 6400
+Duplicate image groups: 0
+Cross-category duplicate groups: 0
+
+RESULT:
+No exact duplicate images detected.

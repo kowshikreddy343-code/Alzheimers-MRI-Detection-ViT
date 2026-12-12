@@ -1,0 +1,5 @@
+Class,Original ViT,Balanced ViT,Difference
+Mild Demented,0.38,0.37,-0.010000000000000009
+Moderate Demented,0.0,0.08,0.08
+Non Demented,0.73,0.74,0.010000000000000009
+Very Mild Demented,0.49,0.43,-0.06

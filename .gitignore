@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Raw MRI dataset
+datasets/raw/
+
+# Trained model checkpoints
+outputs/*.pth
+outputs/*.pt
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+datasets/
